@@ -2,6 +2,9 @@
 
 SignalDesk is a lightweight full-stack incident triage board built with the MERN stack for cloud engineering teams. It provides responders with one workspace to log production incidents, track severity and affected services, inspect incident details, and move incidents cleanly through **Open**, **Investigating**, and **Resolved** states.
 
+**Live Demo:** https://cloud-incident-triage-board-client.vercel.app/  
+*(Note: The Express API is hosted on Render's free tier, so the first request after idle may take ~30 seconds to wake up.)*
+
 ## Features and functionality
 
 - **Create, inspect, edit, and delete incidents:** Log incidents with a title (max 100 chars), affected service (max 60 chars), severity (`Low`, `Medium`, `High`, `Critical`), optional responder assignee (max 40 chars), and optional description (max 500 chars); click any incident row to view full details, edit fields, or delete with confirmation.
