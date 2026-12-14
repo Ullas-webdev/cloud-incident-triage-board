@@ -110,7 +110,7 @@ function App() {
           <section className="metrics" aria-label="Incident summary">
             <article className="metric-card"><div className="metric-top"><span>Active incidents</span><span className="metric-icon amber"><Siren size={17} /></span></div><div className="metric-value">{openCount}<span className="metric-trend"><ArrowUpRight size={14} /> live</span></div><div className="metric-foot">Needs attention from your team</div></article>
             <article className="metric-card"><div className="metric-top"><span>Critical severity</span><span className="metric-icon red"><CircleAlert size={17} /></span></div><div className="metric-value">{criticalCount}<span className="metric-caption">unresolved</span></div><div className="metric-foot">Prioritize these incidents first</div></article>
-            <article className="metric-card"><div className="metric-top"><span>Resolved today</span><span className="metric-icon green"><Check size={17} /></span></div><div className="metric-value">{resolvedCount}<span className="metric-trend positive"><ArrowDown size={14} /> tracked</span></div><div className="metric-foot">Closed incidents in this workspace</div></article>
+            <article className="metric-card"><div className="metric-top"><span>Resolved incidents</span><span className="metric-icon green"><Check size={17} /></span></div><div className="metric-value">{resolvedCount}<span className="metric-trend positive"><ArrowDown size={14} /> tracked</span></div><div className="metric-foot">Closed incidents in this workspace</div></article>
           </section>
 
           <section className="incident-panel" id="incidents">
