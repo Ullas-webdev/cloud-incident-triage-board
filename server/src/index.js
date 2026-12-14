@@ -16,7 +16,16 @@ app.get('/api/health', (_req, res) => {
 app.use('/api/incidents', incidentRoutes);
 app.use((error, _req, res, _next) => {
   console.error(error.message);
-  res.status(500).json({ message: 'Something went wrong. Please try again.' });
+
+  if (error.name === 'ValidationError') {
+    return res.status(400).json({
+      message: 'One or more incident fields are invalid.'
+    });
+  }
+
+  return res.status(500).json({
+    message: 'Something went wrong. Please try again.'
+  });
 });
 
 async function start() {
